@@ -1,0 +1,190 @@
+<mxfile host="app.diagrams.net" modified="2026-08-18T00:00:00.000Z" agent="Task2-C4-Generator" version="24.0.0">
+  <diagram name="C4-Container-ToBe" id="c4-C4-Container-ToBe">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="C4 Level 2: Container Diagram — Платформа «Медикаменте» (To-Be)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="800" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="bnd" value="Платформа «Медикаменте»" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;dashPattern=8 4;fontStyle=1;fontSize=13;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="200" y="50" width="1100" height="920" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1" value="Пациент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#08427B;fontColor=#ffffff;strokeColor=#052E56;" vertex="1" parent="1">
+          <mxGeometry x="30" y="200" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2" value="Сотрудники" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#08427B;fontColor=#ffffff;strokeColor=#052E56;" vertex="1" parent="1">
+          <mxGeometry x="30" y="500" width="40" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="gw" value="API Gateway&amp;#xa;[Kong]&amp;#xa;TLS, rate limit, auth" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="80" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag" value="Tagging Service&amp;#xa;+ OpenMetadata" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6DB33F;fontColor=#ffffff;strokeColor=#5A9933;fontSize=10;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="180" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="consent" value="Consent&amp;#xa;Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6DB33F;fontColor=#ffffff;strokeColor=#5A9933;fontSize=10;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="180" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="opa" value="Policy Engine&amp;#xa;[OPA]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6DB33F;fontColor=#ffffff;strokeColor=#5A9933;fontSize=10;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="180" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="dsr" value="Data Subject&amp;#xa;Rights Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6DB33F;fontColor=#ffffff;strokeColor=#5A9933;fontSize=10;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="710" y="180" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="iam" value="IAM&amp;#xa;[Keycloak]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="260" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="vault" value="Vault&amp;#xa;(keys)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="260" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="audit" value="Audit Service&amp;#xa;→ Elasticsearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="510" y="260" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="siem" value="SIEM / Alerting&amp;#xa;[Victoria Metrics]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="260" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal_p" value="Patient Portal&amp;#xa;+ Mobile App" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="370" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal_r" value="Reception&amp;#xa;Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="370" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="crm" value="CRM&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="370" width="100" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="sched" value="Scheduling&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="670" y="370" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="med" value="Medical Records&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="810" y="370" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="bill" value="Billing /&amp;#xa;Payment Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="970" y="370" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="notif" value="Notification&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="440" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv" value="Inventory&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="440" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="db1" value="patients_db&amp;#xa;[PostgreSQL]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="540" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="db2" value="medical_records_db&amp;#xa;[PostgreSQL]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="540" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="db3" value="scheduling_db&amp;#xa;[PostgreSQL]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="540" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="db4" value="billing_db&amp;#xa;[PostgreSQL]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="710" y="540" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="db5" value="lab_db&amp;#xa;[PostgreSQL]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="850" y="540" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="obj" value="Object Storage&amp;#xa;[encrypted scans]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="980" y="540" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="pipe" value="Anonymization&amp;#xa;Pipeline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="250" y="660" width="140" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="lake" value="Data Lake&amp;#xa;(Raw → Trusted → Analytics)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="410" y="660" width="200" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ch" value="ClickHouse&amp;#xa;(OLAP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="630" y="660" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="bi" value="BI / ML / AI&amp;#xa;Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="660" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ext_lab" value="Laboratory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="370" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ext_pay" value="Payment&amp;#xa;Provider" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="450" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="p1" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="p2" target="gw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="Auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="gw" target="iam">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="Policy check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="gw" target="opa">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="gw" target="portal_p">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="gw" target="med">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="Consent check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="crm" target="consent">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="ABAC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="med" target="opa">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" value="PHI [encrypted]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="med" target="db2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="PII [encrypted]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="crm" target="db1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="Bookings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="sched" target="db3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" value="Financial" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="bill" target="db4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" value="Audit events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="med" target="audit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e14" value="CDC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="db1" target="pipe">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e15" value="CDC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="db4" target="pipe">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e16" value="Anonymized" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="pipe" target="lake">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e17" value="Analytics zone" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="lake" target="ch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e18" value="Queries" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="ch" target="bi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e19" value="Tags" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="tag" target="opa">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e20" value="mTLS API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="med" target="ext_lab">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e21" value="PCI DSS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;" edge="1" parent="1" source="bill" target="ext_pay">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl1" value="Integration Layer" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="60" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl2" value="Privacy Governance Layer" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;fontColor=#6DB33F;" vertex="1" parent="1">
+          <mxGeometry x="210" y="160" width="170" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl3" value="Security Layer" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;fontColor=#FF8C00;" vertex="1" parent="1">
+          <mxGeometry x="210" y="240" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl4" value="Business Application Layer" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="350" width="180" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl5" value="Data Domain Layer" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="520" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl6" value="Analytics Layer (Privacy-preserving)" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=2;fontSize=11;fontColor=#9C27B0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="640" width="220" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
