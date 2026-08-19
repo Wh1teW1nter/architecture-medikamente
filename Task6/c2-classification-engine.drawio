@@ -1,0 +1,184 @@
+<mxfile host="app.diagrams.net" modified="2026-08-19T00:00:00.000Z" agent="Task6-C2-Generator" version="24.0.0">
+  <diagram name="C2-Classification-Engine" id="c2-classification">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="C2: Data Classification Engine — «Медикаменте»&amp;#xa;Компонентная диаграмма движка классификации перед загрузкой в Data Lake" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="180" y="10" width="900" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="src1" value="CRM / Patients&amp;#xa;[Source]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="src2" value="Billing&amp;#xa;[Source]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="src3" value="Medical Records&amp;#xa;[Source]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="src4" value="Lab Results&amp;#xa;[Source]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="landing" value="Landing Zone&amp;#xa;[MinIO]&amp;#xa;raw batches" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="200" width="120" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="bnd" value="Classification Engine [Container]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1168BD;dashed=1;dashPattern=8 4;fontStyle=1;fontSize=13;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="360" y="70" width="520" height="420" as="geometry"/>
+        </mxCell>
+        <mxCell id="orch" value="Pipeline Orchestrator&amp;#xa;[Airflow]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="140" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="schema" value="Schema Discovery&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="170" width="130" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="registry" value="Schema Registry&amp;#xa;[Confluent/OM]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="530" y="170" width="130" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="auto" value="Auto-Classifier&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="170" width="130" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="rules" value="Rule Engine&amp;#xa;(R01–R09)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="240" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="ml" value="ML Classifier&amp;#xa;(NER + Content)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9C27B0;fontColor=#ffffff;strokeColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="510" y="240" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="tag" value="Tag Assigner&amp;#xa;Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="650" y="240" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="opa" value="Policy Validator&amp;#xa;[OPA]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="310" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="router" value="Routing Engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="520" y="310" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="anon" value="Anonymization&amp;#xa;Transform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="650" y="310" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="quar" value="Quarantine&amp;#xa;Manager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8C00;fontColor=#ffffff;strokeColor=#CC7000;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="380" width="120" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="lineage" value="Lineage Registrar&amp;#xa;[OpenMetadata]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="520" y="380" width="130" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="metrics" value="Metrics Collector&amp;#xa;[Victoria Metrics]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;fontColor=#ffffff;strokeColor=#3C7FC0;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="670" y="380" width="140" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="dpo" value="DPO Review UI&amp;#xa;[Manual Queue]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="440" width="130" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="z_trusted" value="Trusted Zone&amp;#xa;C0–C2 tagged" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="z_restricted" value="Restricted Vault&amp;#xa;C2–C3 encrypted" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="190" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="z_analytics" value="Analytics Zone&amp;#xa;C0–C1 anonymized" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="260" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="z_quarantine" value="Quarantine Zone&amp;#xa;unclassified" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="330" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="z_audit" value="Audit Log Zone&amp;#xa;classification metadata" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=10;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="400" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ch" value="ClickHouse&amp;#xa;[OLAP]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="260" width="100" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="bi" value="BI / ML Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="330" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="vault" value="HashiCorp Vault&amp;#xa;[Keys]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;fontColor=#ffffff;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="680" y="440" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="batch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="src1" target="landing">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="src2" target="landing">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="src3" target="landing">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="src4" target="landing">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="trigger" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="landing" target="orch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="1. infer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="orch" target="schema">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="register/diff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="schema" target="registry">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="2. classify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="schema" target="auto">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" value="rules" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="auto" target="rules">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="ML" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="auto" target="ml">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" value="3. tags" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="rules" target="tag">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="ml" target="tag">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" value="4. validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="tag" target="opa">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e14" value="5. route" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="opa" target="router">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e15" value="if analytics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="router" target="anon">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e16" value="if fail" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="router" target="quar">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e17" value="review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="quar" target="dpo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e18" value="6. lineage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="router" target="lineage">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e19" value="7. metrics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="lineage" target="metrics">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e20" value="C0–C2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="router" target="z_trusted">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e21" value="C2–C3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="router" target="z_restricted">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e22" value="anonymized" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="anon" target="z_analytics">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="quar" target="z_quarantine">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="lineage" target="z_audit">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e25" value="query" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="z_analytics" target="ch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="ch" target="bi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e27" value="DEK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="vault" target="z_restricted">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e28" value="salt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=9;" edge="1" parent="1" source="vault" target="anon">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" value="Privacy by Design: C3 → never Analytics without Anonymization | Quarantine if confidence &amp;lt; 0.70 | Schema drift → auto re-classify" style="text;html=1;strokeColor=#666666;fillColor=#F5F5F5;align=left;fontSize=9;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="500" width="520" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
